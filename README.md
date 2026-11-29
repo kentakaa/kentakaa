@@ -1,0 +1,108 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Hi%20👋%20I'm%20Arshad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20|%20Building%20Real-time%20Systems&descAlignY=62&descAlign=50" width="100%"/>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+Java+%7C+Spring+Boot;Building+Real-time+Chat+Apps;Learning+System+Design+%2B+AWS+%2B+AI;Open+to+Fresher+Backend+Roles" alt="Typing Animation" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/arshaddev01/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/kentakaa"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=kentakaa&color=2563eb&style=flat-square&label=Profile+Views" />
+</p>
+
+<img src="https://media.giphy.com/media/VgC7xV6yA5Q2g/giphy.gif" width="28"> About Me
+public class Arshad {
+    String focus = "Backend Development";
+    String[] stack = {"Java", "Spring Boot", "Python", "FastAPI", "MongoDB"};
+    String currentlyLearning = "System Design + AWS + AI Integration";
+    String goal = "Build scalable, real-time backend systems";
+
+    boolean openToWork() {
+        return true; // Fresher Backend Roles
+    }
+}
+🔭 Abhi real-time chat backend pe kaam kar raha hu — WebSocket, MongoDB, Spring Boot
+🌱 System Design, AWS/Cloud aur AI Integration seekh raha hu
+💡 Concurrency aur clean backend architecture me interest hai
+🎯 Goal: Ek solid backend developer banna, ek stack se bandh ke nahi
+🚀 Featured Projects
+<table>
+<tr>
+<td width="50%">
+
+💬 Realtime Chat Backend
+Real-time 1-1 + group chat system
+
+Stack: Java 21, Spring Boot 3.5, WebSocket, MongoDB
+
+Plain WebSocket (STOMP se migrate kiya)
+Real-time messaging, rooms, presence
+Scalable backend structure
+🔗 View Repo
+
+</td>
+<td width="50%">
+
+⚡ FastAPI Demo
+Lightweight, fast API demo
+
+Stack: Python, FastAPI
+
+Clean REST APIs
+Fast + production-ready structure
+Resume + portfolio ke liye built
+🔗 View Repo
+
+</td>
+</tr>
+</table>
+
+Aur projects ke liye pinned repos check karo 👇
+
+🛠️ Tech Stack
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,mongodb,go,git,github,postman,idea,vscode,linux&perline=6" />
+</p>
+
+<p align="center">
+<b>Languages:</b> Java • Python • Go (Learning) • HTML/CSS<br>
+<b>Backend:</b> Spring Boot • FastAPI • WebSocket • REST APIs<br>
+<b>DB / Tools:</b> MongoDB • Git • GitHub • Postman • IntelliJ
+</p>
+
+📊 GitHub Stats
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=kentakaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kentakaa&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kentakaa&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kentakaa&theme=tokyo-night&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=kentakaa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+</p>
+
+🤝 Let's Connect
+<p align="center">
+<a href="https://www.linkedin.com/in/arshaddev01/"><img src="https://img.shields.io/badge/LinkedIn-arshaddev01-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://github.com/kentakaa"><img src="https://img.shields.io/badge/GitHub-kentakaa-181717?style=for-the-badge&logo=github" /></a>
+</p>
+
+<p align="center">
+<i>“Backend strong hoga, toh product kabhi slow nahi hoga.”</i><br>
+<b>Open to — Fresher Backend Roles • Internships • Collaborations</b>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=120&section=footer" width="100%"/>
